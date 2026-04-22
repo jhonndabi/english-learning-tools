@@ -20,6 +20,8 @@ This repository was created to store some free (or some features free) online to
 
 ## Apps
 
+[Numblr](https://numblr.io)
+
 [Duolingo - Android](https://play.google.com/store/apps/details?id=com.duolingo)
 
 [Memrise - Android](https://play.google.com/store/apps/details?id=com.memrise.android.memrisecompanion)
