@@ -14,6 +14,8 @@ This repository was created to store some free (or some features free) online to
 
 [YouGlish - Improve your pronunciation](https://pt.youglish.com/)
 
+[XO English - Search English phrases in real movie, TV & TED clips (free, no login)](https://www.xoenglish.com/tools/movie-quote-finder/)
+
 [Mairo Vergara - Learn English with Youtube Videos](http://www.mairovergara.com/category/aprendendo-ingles-com-videos/)
 
 [BBC Learning English](http://www.bbc.co.uk/learningenglish/english/)
